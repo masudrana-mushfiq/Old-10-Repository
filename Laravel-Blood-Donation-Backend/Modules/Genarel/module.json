@@ -1,0 +1,11 @@
+{
+    "name": "Genarel",
+    "alias": "genarel",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Genarel\\Providers\\GenarelServiceProvider"
+    ],
+    "files": []
+}

@@ -1,0 +1,10 @@
+{
+    "User": true,
+    "SuperAdmin": true,
+    "Admin": true,
+    "JelaAdmin": true,
+    "Reminder": true,
+    "Genarel": true,
+    "Dashboard": true,
+    "Donar": true
+}

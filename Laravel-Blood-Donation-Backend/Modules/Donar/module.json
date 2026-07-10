@@ -1,0 +1,11 @@
+{
+    "name": "Donar",
+    "alias": "donar",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Donar\\Providers\\DonarServiceProvider"
+    ],
+    "files": []
+}

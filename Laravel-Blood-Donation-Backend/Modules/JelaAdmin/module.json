@@ -1,0 +1,11 @@
+{
+    "name": "JelaAdmin",
+    "alias": "jelaadmin",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\JelaAdmin\\Providers\\JelaAdminServiceProvider"
+    ],
+    "files": []
+}

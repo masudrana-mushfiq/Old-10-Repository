@@ -1,0 +1,247 @@
+/* Professional Management Pages Styling */
+
+/* Clean Stat Cards */
+.stat-card-modern {
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    transition: all 0.2s ease;
+    overflow: hidden;
+    position: relative;
+}
+
+.stat-card-modern:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-color: #d1d5db;
+}
+
+.stat-card-modern::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+}
+
+.stat-card-modern.text-white {
+    border-color: rgba(255, 255, 255, 0.2);
+}
+
+.stat-card-modern .stat-icon {
+    font-size: 2.5rem;
+    opacity: 0.6;
+}
+
+.stat-card-modern .stat-value {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 0.25rem;
+    color: #111827;
+}
+
+.stat-card-modern.text-white .stat-value {
+    color: #ffffff;
+}
+
+.stat-card-modern .stat-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #6b7280;
+}
+
+.stat-card-modern.text-white .stat-label {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+/* Clean Filter Card */
+.filter-card-modern {
+    background: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.filter-card-modern .form-control,
+.filter-card-modern .form-select {
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    transition: all 0.15s;
+}
+
+.filter-card-modern .form-control:focus,
+.filter-card-modern .form-select:focus {
+    border-color: #059669;
+    box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.08);
+}
+
+/* Clean Table */
+.modern-table-wrapper {
+    background: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    overflow: hidden;
+}
+
+.modern-table {
+    margin-bottom: 0;
+}
+
+.modern-table thead {
+    background: #f9fafb;
+}
+
+.modern-table thead th {
+    color: #374151;
+    font-weight: 600;
+    padding: 0.875rem 1rem;
+    border: none;
+    font-size: 0.8125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.025em;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.modern-table tbody tr {
+    transition: background 0.15s;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.modern-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.modern-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.modern-table tbody td {
+    padding: 0.875rem 1rem;
+    vertical-align: middle;
+    color: #374151;
+    font-size: 0.875rem;
+}
+
+/* Clean Avatar */
+.avatar-modern {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.8125rem;
+    background: #10b981;
+    color: white;
+}
+
+/* Clean Badges */
+.badge-modern {
+    padding: 0.25rem 0.5rem;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 0.75rem;
+}
+
+/* Clean Action Buttons */
+.action-buttons-modern .btn {
+    border-radius: 6px;
+    padding: 0.375rem 0.75rem;
+    transition: all 0.15s;
+    border-width: 1px;
+    font-weight: 500;
+}
+
+.action-buttons-modern .btn:hover {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.action-buttons-modern .btn-outline-info:hover {
+    background-color: #06b6d4;
+    border-color: #06b6d4;
+    color: white;
+}
+
+.action-buttons-modern .btn-outline-primary:hover {
+    background-color: #3b82f6;
+    border-color: #3b82f6;
+    color: white;
+}
+
+.action-buttons-modern .btn-outline-danger:hover {
+    background-color: #ef4444;
+    border-color: #ef4444;
+    color: white;
+}
+
+/* Clean Empty State */
+.empty-state-modern {
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.empty-state-modern i {
+    font-size: 3rem;
+    color: #d1d5db;
+    margin-bottom: 0.75rem;
+}
+
+/* Clean Card Header */
+.modern-card-header {
+    background: #ffffff;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.modern-card-header h5 {
+    margin: 0;
+    font-weight: 600;
+    font-size: 1.0625rem;
+    color: #111827;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .stat-card-modern .stat-value {
+        font-size: 1.75rem;
+    }
+
+    .stat-card-modern .stat-icon {
+        font-size: 2rem;
+    }
+
+    .modern-table thead th {
+        font-size: 0.75rem;
+        padding: 0.75rem 0.5rem;
+    }
+
+    .modern-table tbody td {
+        padding: 0.75rem 0.5rem;
+        font-size: 0.8125rem;
+    }
+}
+
+/* Clean Input Groups */
+.input-group-modern .input-group-text {
+    border-radius: 6px 0 0 6px;
+    border-color: #d1d5db;
+    background-color: #f9fafb;
+}
+
+.input-group-modern .form-control {
+    border-left: none;
+}
+
+.input-group-modern .form-control:focus {
+    border-left: 1px solid #059669;
+}
+
+/* Card Footer */
+.card-footer.border-top {
+    background: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    padding: 1rem 1.5rem;
+}
+
+
